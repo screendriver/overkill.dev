@@ -12,7 +12,7 @@
 		"modern-normalize": "3.0.1"
 	},
 	"devDependencies": {
-		"@fontsource/ibm-plex-sans": "6.0.0",
+		"@fontsource/ibm-plex-sans": "6.0.1",
 		"@fontsource/press-start-2p": "6.0.0",
 		"prettier": "3.10.3",
 		"rust-just": "1.60.0",
